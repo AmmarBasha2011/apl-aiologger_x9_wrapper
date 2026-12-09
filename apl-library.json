@@ -1,20 +1,20 @@
 {
-  "name": "aiologger_x9_wrapper",
-  "package": "aiologger_x9_wrapper",
-  "version": "1.0.0",
-  "title": "مكتبة aiologger_x9_wrapper — مكتبة aiologger_x9_wrapper للغة APL للغة APL",
-  "description": "مكتبة aiologger_x9_wrapper للغة APL. كلمات عربية للغة APL تلف حزمة aiologger_x9_wrapper.",
-  "entry": "aiologger_x9_wrapper_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aiologger_x9_wrapper"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aiologger_x9_wrapper"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aiologger_x9_wrapper"
+ "name": "aiologger_x9_wrapper",
+ "package": "aiologger_x9_wrapper",
+ "version": "1.0.0",
+ "title": "مكتبة aiologger_x9_wrapper للغة APL",
+ "description": "مكتبة aiologger_x9_wrapper للغة APL. كلمات عربية للغة APL تلف حزمة aiologger_x9_wrapper.",
+ "entry": "aiologger_x9_wrapper_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aiologger_x9_wrapper"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aiologger_x9_wrapper"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aiologger_x9_wrapper"
 }
