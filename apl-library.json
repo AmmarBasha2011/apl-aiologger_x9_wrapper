@@ -3,7 +3,7 @@
  "package": "aiologger_x9_wrapper",
  "version": "1.0.0",
  "title": "مكتبة aiologger_x9_wrapper للغة APL",
- "description": "مكتبة aiologger_x9_wrapper للغة APL. كلمات عربية للغة APL تلف حزمة aiologger_x9_wrapper.",
+ "description": "تسجيل غير متزامن بأسماء عربية: تنسيق السجلات وإدارتها في مجلدات تلقائياً.",
  "entry": "aiologger_x9_wrapper_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
